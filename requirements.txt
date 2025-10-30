@@ -1,0 +1,8 @@
+flask
+gunicorn
+tensorflow
+pillow
+numpy
+requests
+werkzeug
+h5py
